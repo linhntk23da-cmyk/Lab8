@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "154906994447",
+    "project_id": "dnhdky",
+    "storage_bucket": "dnhdky.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:154906994447:android:b70cad18ed71102a45407a",
+        "android_client_info": {
+          "package_name": "com.example.dndk"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDPs7cpCQbdd8qvH42icYEe-j6F5qwVti4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
